@@ -6,6 +6,15 @@ from dataclasses import dataclass
 import copy
 import numpy as np
 
+from .enhanced import (
+    FeatureEncryptionConfig,
+    FeatureEncryptor,
+    LocalInferenceCache,
+    EdgeOptimizedModel,
+    EdgeInferenceEngine,
+    ModelCompressor
+)
+
 
 class ModelQuantization:
     def __init__(
